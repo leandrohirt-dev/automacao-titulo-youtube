@@ -9,7 +9,6 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copiar todos os arquivos para o container
-# Lembre-se: O Dokploy vai copiar o seu token.pickle junto (ele não pode estar no .gitignore do Dokploy/Git)
 COPY . .
 
 # Comando para manter o script rodando em loop contínuo
