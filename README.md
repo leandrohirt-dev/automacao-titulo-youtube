@@ -24,7 +24,7 @@ Siga o passo a passo abaixo para rodar o código na sua própria máquina:
 
 **1. Clone este repositório** (ou baixe os arquivos):
 ```bash
-git clone https://github.com/SEU_USUARIO/automacao-titulo-youtube.git
+git clone https://github.com/leandrohirt-dev/automacao-titulo-youtube.git
 cd automacao-titulo-youtube
 ```
 
