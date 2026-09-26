@@ -1,0 +1,26 @@
+# Ambientes Virtuais (Virtual Environments)
+venv/
+env/
+.venv/
+.env/
+
+# Cache do Python e binários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos sensíveis de Autenticação
+.env
+client_secret.json
+token.pickle
+
+# Configurações de IDE e Editores locais
+.vscode/
+.idea/
+*.swp
+
+# Arquivos de log e SO
+*.log
+.DS_Store
+Thumbs.db
